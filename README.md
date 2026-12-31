@@ -70,7 +70,7 @@ transforming, and interpreting business data.
 Data cleaning, transformation, and
 exploratory analysis using Python.
 
-**Technologies:** Python, Pandas
+**Technologies:** Python, Pandas,Numpy,matplotlib
 
 ### 📈 Business Intelligence Dashboards
 
@@ -84,22 +84,6 @@ business performance and KPI monitoring.
 Analytical projects focused on healthcare
 operations, business processes, and
 operational performance.
-
-**Focus:** Healthcare Analytics, Business Analysis
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-https://github-readme-stats.vercel.app/api?username=intekhab3&show_icons=true&theme=tokyonight&hide_border=true
-
-https://github-readme-stats.vercel.app/api/top-langs/?username=intekhab3&layout=compact&theme=tokyonight&hide_border=true
-
-</div>
-
----
 
 ## 🎯 Professional Expertise
 
@@ -117,7 +101,7 @@ I welcome opportunities to collaborate on
 data analytics, business intelligence,
 business analysis, and healthcare analytics projects.
 
-📧 Email: Add your professional email
+📧 Email: Intekhabkhan1995@gmail.com
 
 🌐 GitHub: https://github.com/intekhab3
 
